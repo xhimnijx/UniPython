@@ -58,6 +58,7 @@ top_products = df.groupby('Product')['Customer Price'].sum().nlargest(10)
 top_products.plot(kind='bar')
 plt.xticks(rotation=45)
 plt.title('Top 10 Products by Total Sale Revenue')
+plt.savefig("top_ten_by_total_revenue")
 plt.show()
 
 # ci
@@ -70,6 +71,7 @@ monthly_sales.plot(kind='line', marker='o')
 plt.xlabel('Month')
 plt.ylabel('Total Sales')
 plt.title('Total Sales by Month for Each Store')
+plt.savefig("total_sales_by_month_for_each_store")
 plt.show()
 
 # di
@@ -84,6 +86,7 @@ df['Time (Decimal)'].hist(bins=32)
 plt.xlabel('Time (Decimal)')
 plt.ylabel('Frequency')
 plt.title('Histogram of Sale Times (Decimal)')
+plt.savefig("histogram_of_sale_times_decimal")
 plt.show()
 
 # ei
@@ -92,6 +95,7 @@ df.groupby('Store')['Profit'].sum().plot(kind='bar')
 plt.xlabel('Store')
 plt.ylabel('Total Profit')
 plt.title('Total Profit by Store')
+plt.savefig("total_profit_by_store")
 plt.show()
 
 # eii
